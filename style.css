@@ -127,6 +127,21 @@ html[lang=ko] .sp-hero h1,html[lang=ko] .sp-card h3,html[lang=ko] .sp-term h2,ht
 html[lang=ko] .sp-sig td.f{font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif;font-weight:700}
 @media (max-width:600px){.sp-hero{padding:30px 20px}.sp-hero h1{font-size:28px}.sp-term{padding:24px 20px}.sp-term h2{font-size:25px}}
 
+.sp-hero ul{margin:0;padding-left:20px}.sp-hero li{font-size:16px;line-height:1.6;margin:0 0 6px}
+.sp-card .sp-why{font-size:15px}.sp-card .sp-watch{color:#6b6788;font-size:14px}
+.sp-num{display:flex;gap:18px;align-items:baseline}.sp-num b{font:700 40px/1 Fraunces,Georgia,serif;color:#4b3aa8;white-space:nowrap}
+.sp-num p{margin:0}
+.sp-also{list-style:none;margin:0;padding:0}.sp-also li{padding:10px 0;border-bottom:1px solid #ece8f7;font-size:15px;line-height:1.55}
+.sp-also li:last-child{border-bottom:0}.sp-also .sp-chip{margin:0 8px 0 0}
+.sp-term h3{font:700 19px/1.3 Fraunces,Georgia,serif;margin:0 0 10px;color:#fff}.sp-term p+p{margin-top:10px}
+.sp-term ol,.sp-term ul{margin:4px 0 0;padding-left:20px;font-size:14.5px;line-height:1.65}.sp-term a{color:#9fe8de}
+.sp-term sup a{color:#b9adff}.sp-term .sp-rel{color:#b9adff;font-size:13.5px}
+.sp-dec{display:grid;gap:12px}.sp-dec .sp-card{margin:0}.sp-dec h3{font-size:17px}
+.sp-card sup a,.sp-hero sup a{font-size:11px;text-decoration:none;color:#7b6fc2}
+.sp-crumb{font-size:13.5px;color:#6b6788;margin:0 0 6px}.sp-crumb a{color:#4b3aa8}
+html[lang=ko] .sp-num b,html[lang=ko] .sp-term h3{font-family:'Pretendard Variable',Pretendard,sans-serif}
+@media (max-width:600px){.sp-num{display:block}.sp-num b{display:block;margin-bottom:8px;font-size:34px}}
+
 .cm-progress{font-weight:600;color:#1b1633;margin:6px 0 14px}
 .cm-map{margin:0 0 30px}.cm-lane{font-size:13px;color:#6b6788;margin:10px 0 6px}
 .cm-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
