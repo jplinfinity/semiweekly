@@ -126,3 +126,17 @@ a.sp-hero:hover h1{text-decoration:underline}
 html[lang=ko] .sp-hero h1,html[lang=ko] .sp-card h3,html[lang=ko] .sp-term h2,html[lang=ko] .sp-row h3,html[lang=ko] .sp-tcard h2,
 html[lang=ko] .sp-sig td.f{font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif;font-weight:700}
 @media (max-width:600px){.sp-hero{padding:30px 20px}.sp-hero h1{font-size:28px}.sp-term{padding:24px 20px}.sp-term h2{font-size:25px}}
+
+.cm-progress{font-weight:600;color:#1b1633;margin:6px 0 14px}
+.cm-map{margin:0 0 30px}.cm-lane{font-size:13px;color:#6b6788;margin:10px 0 6px}
+.cm-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.cm-stage{display:block;background:#fff;border:1px solid #e7e3f6;border-radius:14px;padding:10px 12px;min-height:92px;color:inherit;text-decoration:none}
+.cm-stage b{display:block;font-size:14px;color:#1b1633;margin:0 0 4px}.cm-stage a{text-decoration:none}
+.cm-stage.cm-off{background:transparent;border-style:dashed;color:#8c88a6}.cm-stage.cm-off b{color:#8c88a6}
+.cm-n{display:block;font-size:12px;color:#6b6788;margin:0 0 6px}
+.cm-chip{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;background:#efeaff;color:#4b3aa8;margin:0 4px 4px 0;text-decoration:none}
+.cm-chip.cm-lesson{background:#e2f6f0;color:#0f6e56}a.cm-chip:hover{filter:brightness(.95)}
+.cm-legend{margin:10px 0 0;font-size:12px}.cm-sec{margin:0 0 26px}.cm-sec h2{font-size:20px;margin:0 0 4px}
+.cm-kind{display:inline-block;font-size:11px;font-weight:600;color:#0f6e56;background:#e2f6f0;border-radius:99px;padding:1px 8px;margin:0 0 6px}
+.sp-tcard h3{margin:0 0 6px;font-size:17px}
+@media (max-width:640px){.cm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
