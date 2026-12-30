@@ -138,6 +138,8 @@ html[lang=ko] .sp-sig td.f{font-family:'Pretendard Variable',Pretendard,-apple-s
 .sp-term sup a{color:#b9adff}.sp-term .sp-rel{color:#b9adff;font-size:13.5px}
 .sp-dec{display:grid;gap:12px}.sp-dec .sp-card{margin:0}.sp-dec h3{font-size:17px}
 .sp-card sup a,.sp-hero sup a{font-size:11px;text-decoration:none;color:#7b6fc2}
+.sp-btn{display:inline-block;background:#1b1633;color:#fff;border-radius:99px;padding:10px 22px;font-weight:600;font-size:14px;text-decoration:none}
+.sp-btn:hover{background:#4b3aa8}.sp-btn.alt{background:#fff;color:#1b1633;border:1px solid #d8d1f5}.sp-btn.alt:hover{border-color:#4b3aa8}
 .sp-crumb{font-size:13.5px;color:#6b6788;margin:0 0 6px}.sp-crumb a{color:#4b3aa8}
 html[lang=ko] .sp-num b,html[lang=ko] .sp-term h3{font-family:'Pretendard Variable',Pretendard,sans-serif}
 @media (max-width:600px){.sp-num{display:block}.sp-num b{display:block;margin-bottom:8px;font-size:34px}}
