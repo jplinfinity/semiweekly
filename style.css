@@ -96,7 +96,12 @@ button,input,select,textarea{font-family:inherit}
 .btn{background:#1b1633;border-radius:99px}
 .thanks{background-color:#e3dcff;background-image:linear-gradient(120deg,#ffd9e8 0%,#e3dcff 35%,#cdf3ef 70%,#fff1c9 100%);border:0}
 footer.foot{border-top:1px solid #e7e3f6}
-@media (max-width:600px){nav{padding:12px}nav .in{gap:10px}nav .logo{font-size:19px}nav a{font-size:13px}nav .navbtn{padding:6px 11px}}
+@media (max-width:600px){nav{padding:12px}nav .in{gap:10px}nav .logo{font-size:19px}nav a{font-size:13px}nav .navbtn{padding:6px 11px}
+.signup input[type=email]{font-size:16px}.signup button{flex:1 1 100%}}
+@media (max-width:430px){nav .in{gap:8px}nav .logo{font-size:17px}nav a{font-size:12px;white-space:nowrap}}
+@media (min-width:345px){nav .in{flex-wrap:nowrap}}
+.signup.short{padding:20px 22px}.signup.short h2{font-size:19px}.signup.short p{font-size:14px;margin:0 0 12px}
+.signup.short .langpick{margin:10px 0 0}.sp-hero+.signup{margin-top:0}.signup{scroll-margin-top:16px}
 
 .sp-hero{display:block;background-color:#e3dcff;background-image:linear-gradient(120deg,#ffd9e8 0%,#e3dcff 35%,#cdf3ef 70%,#fff1c9 100%);color:#1b1633;border-radius:22px;padding:42px 30px;margin:0 0 22px;text-decoration:none}
 .sp-hero h1{font:700 36px/1.12 Fraunces,Georgia,serif;margin:10px 0 14px;color:#1b1633}.sp-hero p{font-size:16px;line-height:1.6;margin:0}
