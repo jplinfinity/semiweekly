@@ -84,7 +84,9 @@ nav .logo{font:700 24px Fraunces,Georgia,serif;letter-spacing:0;background:none;
 nav a{color:#6b6788;font-weight:600;font-size:14px}nav a.on,nav a:hover{color:#1b1633}
 nav .navbtn{background:#1b1633;color:#fff;border-radius:99px;padding:7px 16px}nav .navbtn:hover{color:#fff;filter:none;background:#4b3aa8}
 h1.page,.sec-head h2,.signup h2,.hero-issue h1,.title{font-family:Fraunces,Georgia,serif;letter-spacing:0}
-html[lang=ko] h1.page,html[lang=ko] .signup h2{font-family:'Pretendard Variable',Pretendard,sans-serif}
+/* Fraunces and Inter have no Korean letters: every Korean heading and label uses the Korean page font instead. */
+html[lang=ko] :is(h1,h2,h3,h4,.title,.sp-lab){font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif}
+button,input,select,textarea{font-family:inherit}
 .sec-head{background:none;border-bottom:2px solid #1b1633}
 .signup{background:#fff;border:1px solid #e7e3f6;border-radius:22px;box-shadow:0 6px 20px rgba(60,40,140,.06)}
 .signup button{background:#1b1633;border-radius:99px}.signup button:hover{background:#4b3aa8}
