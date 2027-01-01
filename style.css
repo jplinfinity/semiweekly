@@ -230,5 +230,6 @@ html[lang=ko] .sp-num b,html[lang=ko] .sp-term h3{font-family:'Pretendard Variab
 .mp-mini i{position:absolute;left:0;right:0;border-top:1px solid #ece8f7}.mp-mini em{position:absolute;white-space:nowrap;right:100%;top:-9px;margin-right:8px;font:12px/18px Inter,Pretendard,sans-serif;color:#6b6788}
 .mp-mini b{position:absolute;right:-5px;width:8px;height:8px;margin-top:-5px;border:1px solid #fff;border-radius:50%}
 .mp-ends{display:flex;justify-content:space-between;margin:8px 0 0 34px;font-size:12px;color:#6b6788}
-@media (max-width:520px){nav .mp-nav{display:none}}
+nav .mp-nav{white-space:nowrap}
+@media (max-width:679px){nav .mp-nav{display:none}}
 @media (max-width:600px){.mp-tiles{grid-template-columns:1fr}.mp-range button{padding:9px 15px}}
