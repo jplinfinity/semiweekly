@@ -240,6 +240,8 @@ footer.foot .in.legal{margin-top:8px;gap:6px 16px}footer.foot .legal a{color:#4b
 .fb{margin:30px 0 0;background:#fff;border:1px solid #e7e3f6;border-radius:22px;padding:20px 22px;scroll-margin-top:16px}
 .fb h2{font:700 19px/1.3 Fraunces,Georgia,serif;margin:0 0 6px}.fb p{font-size:14px;margin:0 0 12px}
 .fb textarea{display:block;width:100%;min-height:84px;padding:12px 16px;border:1px solid #cfc8e8;border-radius:14px;background:#fbfaff;color:#1b1633;font-size:16px;line-height:1.5;resize:vertical}
-.fb button{margin:12px 0 10px;background:#1b1633;color:#fff;border:0;border-radius:99px;padding:11px 22px;font-weight:600;font-size:15px;cursor:pointer}
-.fb button:hover{background:#4b3aa8}.fb .muted{margin:0}
+.fb input[type=email]{display:block;width:100%;margin:10px 0 0;padding:11px 16px;border:1px solid #cfc8e8;border-radius:99px;background:#fbfaff;color:#1b1633;font-size:16px}
+.fb .hp{position:absolute;left:-9999px}.fb ::placeholder{color:#6b6788;opacity:1}.fb button[disabled]{opacity:.6;cursor:default}
+.fb button{margin:12px 0 0;background:#1b1633;color:#fff;border:0;border-radius:99px;padding:11px 22px;font-weight:600;font-size:15px;cursor:pointer}
+.fb button:hover{background:#4b3aa8}.fb .st{margin:10px 0 0;font-weight:600}.fb .st:empty{display:none}
 @media (max-width:600px){.fb button{width:100%}footer.foot .legal .r{flex-basis:100%}}
